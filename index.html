@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TurnPlan</title>
+<meta name="description" content="Shifts, time off, hours and reminders in one calendar, for every job.">
+<link rel="icon" href="immagini/icona.png">
+<style>
+:root { color-scheme: light dark; --bg: #fff; --text: #1d1f23; --soft: #5c636e; --accent: #b71c1c; --line: #dfe2e7; }
+@media (prefers-color-scheme: dark) { :root { --bg: #15171a; --text: #e8eaed; --soft: #a9b0ba; --accent: #ff8a80; --line: #33373d; } }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 system-ui, sans-serif; overflow-wrap: break-word; }
+nav, article { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+nav { display: flex; flex-wrap: wrap; gap: 4px 18px; padding-top: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+nav a { padding: 6px 0; text-decoration: none; }
+nav a[aria-current] { font-weight: 700; border-bottom: 2px solid; }
+a { color: var(--accent); }
+article { padding-bottom: 48px; scroll-margin-top: 200px; }
+h1 { font-size: 1.7rem; line-height: 1.25; margin: 28px 0 4px; }
+h2 { font-size: 1.15rem; margin: 28px 0 6px; }
+p, ul { margin: 0 0 10px; }
+ul { padding-left: 22px; }
+li { margin-bottom: 6px; }
+header { display: flex; gap: 16px; align-items: center; margin: 28px 0 14px; }
+header img { border-radius: 16px; }
+header h1, header p { margin: 0; }
+.shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 18px 0; }
+.shots img { width: 100%; height: auto; border-radius: 10px; }
+.date { color: var(--soft); }
+</style>
+</head>
+<body>
+<nav><a href="#it" lang="it">Italiano</a> <a href="#en" lang="en">English</a> <a href="#es" lang="es">Español</a> <a href="#pt" lang="pt">Português</a> <a href="#fr" lang="fr">Français</a> <a href="#de" lang="de">Deutsch</a></nav>
+<main>
+<article id="it" lang="it">
+<header><img src="immagini/icona.png" width="72" height="72" alt=""><div><h1>TurnPlan</h1><p class="date">Turni, ferie, ore e promemoria in un solo calendario, per ogni lavoro</p></div></header>
+<p>TurnPlan è l'app Android per chi lavora a turni e per chi ha orari da tenere in ordine. Scegli il tuo lavoro, indica il turno di oggi e il calendario si riempie da solo.</p>
+<div class="shots">
+<img src="immagini/it-1.jpg" width="540" height="960" loading="lazy" alt="Il calendario del mese con turni ed eventi">
+<img src="immagini/it-2.jpg" width="540" height="960" loading="lazy" alt="La scelta dell'orario di lavoro">
+<img src="immagini/it-3.jpg" width="540" height="960" loading="lazy" alt="Il resoconto di turni e ore">
+</div>
+<h2>Cosa puoi fare</h2>
+<ul>
+<li>Partire da orari pronti o comporre la tua sequenza di turni e riposi.</li>
+<li>Aggiungere ferie, permessi, straordinari, note e scadenze, con i promemoria.</li>
+<li>Vedere ore, ferie e turni svolti, ed esportare tutto in PDF.</li>
+<li>Usare i widget e aprire il calendario sul computer, nella stessa rete Wi-Fi.</li>
+</ul>
+<h2>Google Calendar: a cosa serve e quali dati usa</h2>
+<p>Il collegamento è facoltativo e parte solo se lo attivi tu. L'app chiede il permesso di:</p>
+<ul>
+<li><b>creare un calendario dedicato</b> nel tuo account e tenerci aggiornati i turni e gli eventi che scegli;</li>
+<li><b>vedere l'elenco dei tuoi calendari</b>, per farti scegliere da quali importare;</li>
+<li><b>leggere gli eventi</b> dei calendari scelti, per copiarli in TurnPlan quando lo chiedi. TurnPlan non modifica e non cancella gli eventi degli altri tuoi calendari.</li>
+</ul>
+<p>Se vuoi, l'app salva i backup nella cartella TurnApp del tuo <b>Google Drive</b>. Può vedere solo i file che ha creato lei.</p>
+<p>I dati passano direttamente tra il telefono e Google: non li riceviamo, non li vendiamo e non li usiamo per la pubblicità. Puoi scollegare l'account nell'app o togliere il permesso dal tuo <a href="https://myaccount.google.com/permissions">account Google</a>.</p>
+<h2>Contatti</h2>
+<p>BravuraLabs · <a href="mailto:calendarioturnario@gmail.com">calendarioturnario@gmail.com</a></p>
+<p><a href="privacy.html#it"><b>Informativa sulla privacy</b></a></p>
+<p class="date">L'app è gratuita, con annunci e funzioni extra facoltative. È un'app indipendente: non rappresenta enti pubblici o aziende.</p>
+</article>
+<article id="en" lang="en">
+<header><img src="immagini/icona.png" width="72" height="72" alt=""><div><h1>TurnPlan</h1><p class="date">Shifts, time off, hours and reminders in one calendar, for every job</p></div></header>
+<p>TurnPlan is the Android app for people who work shifts, and for anyone with working hours to keep in order. Choose your job, say which shift you have today and the calendar fills itself in.</p>
+<div class="shots">
+<img src="immagini/en-1.jpg" width="540" height="960" loading="lazy" alt="The month calendar with shifts and events">
+<img src="immagini/en-2.jpg" width="540" height="960" loading="lazy" alt="Choosing the work schedule">
+<img src="immagini/en-3.jpg" width="540" height="960" loading="lazy" alt="The report of shifts and hours">
+</div>
+<h2>What you can do</h2>
+<ul>
+<li>Start from ready-made schedules or build your own sequence of shifts and days off.</li>
+<li>Add holidays, time off, overtime, notes and deadlines, with reminders.</li>
+<li>See your hours, holidays and shifts worked, and export them as PDF.</li>
+<li>Use the widgets and open the calendar on a computer on the same Wi-Fi network.</li>
+</ul>
+<h2>Google Calendar: what it is for and which data it uses</h2>
+<p>The connection is optional and starts only if you turn it on. The app asks for permission to:</p>
+<ul>
+<li><b>create a dedicated calendar</b> in your account and keep the shifts and events you choose up to date there;</li>
+<li><b>see the list of your calendars</b>, so that you can choose which ones to import from;</li>
+<li><b>read the events</b> of the calendars you choose, to copy them into TurnPlan when you ask for it. TurnPlan does not change or delete events in your other calendars.</li>
+</ul>
+<p>If you want, the app saves backups in the TurnApp folder of your <b>Google Drive</b>. It can see only the files it created.</p>
+<p>Data passes directly between your phone and Google: we do not receive it, sell it or use it for advertising. You can disconnect the account in the app or remove the permission in your <a href="https://myaccount.google.com/permissions">Google Account</a>.</p>
+<h2>Contact</h2>
+<p>BravuraLabs · <a href="mailto:calendarioturnario@gmail.com">calendarioturnario@gmail.com</a></p>
+<p><a href="privacy.html#en"><b>Privacy policy</b></a></p>
+<p class="date">The app is free, with ads and optional extra features. It is an independent app and does not represent public bodies or companies.</p>
+</article>
+<article id="es" lang="es">
+<header><img src="immagini/icona.png" width="72" height="72" alt=""><div><h1>TurnPlan</h1><p class="date">Turnos, vacaciones, horas y recordatorios en un solo calendario, para cada trabajo</p></div></header>
+<p>TurnPlan es la app de Android para quien trabaja a turnos y para quien tiene horarios que organizar. Elige tu trabajo, indica el turno de hoy y el calendario se rellena solo.</p>
+<div class="shots">
+<img src="immagini/es-1.jpg" width="540" height="960" loading="lazy" alt="El calendario del mes con turnos y eventos">
+<img src="immagini/es-2.jpg" width="540" height="960" loading="lazy" alt="La elección del horario de trabajo">
+<img src="immagini/es-3.jpg" width="540" height="960" loading="lazy" alt="El informe de turnos y horas">
+</div>
+<h2>Qué puedes hacer</h2>
+<ul>
+<li>Empezar con horarios listos o crear tu secuencia de turnos y descansos.</li>
+<li>Añadir vacaciones, permisos, horas extra, notas y vencimientos, con recordatorios.</li>
+<li>Ver horas, vacaciones y turnos realizados, y exportarlo todo en PDF.</li>
+<li>Usar los widgets y abrir el calendario en el ordenador, en la misma red Wi-Fi.</li>
+</ul>
+<h2>Google Calendar: para qué sirve y qué datos usa</h2>
+<p>La conexión es opcional y empieza solo si tú la activas. La app pide permiso para:</p>
+<ul>
+<li><b>crear un calendario propio</b> en tu cuenta y mantener al día los turnos y eventos que elijas;</li>
+<li><b>ver la lista de tus calendarios</b>, para que elijas de cuáles importar;</li>
+<li><b>leer los eventos</b> de los calendarios elegidos, para copiarlos en TurnPlan cuando lo pidas. TurnPlan no modifica ni borra los eventos de tus otros calendarios.</li>
+</ul>
+<p>Si quieres, la app guarda las copias en la carpeta TurnApp de tu <b>Google Drive</b>. Solo puede ver los archivos creados por ella.</p>
+<p>Los datos pasan directamente entre el teléfono y Google: no los recibimos, no los vendemos y no los usamos para publicidad. Puedes desconectar la cuenta en la app o retirar el permiso en tu <a href="https://myaccount.google.com/permissions">cuenta de Google</a>.</p>
+<h2>Contacto</h2>
+<p>BravuraLabs · <a href="mailto:calendarioturnario@gmail.com">calendarioturnario@gmail.com</a></p>
+<p><a href="privacy.html#es"><b>Política de privacidad</b></a></p>
+<p class="date">La app es gratuita, con anuncios y funciones extra opcionales. Es una app independiente: no representa a organismos públicos ni empresas.</p>
+</article>
+<article id="pt" lang="pt">
+<header><img src="immagini/icona.png" width="72" height="72" alt=""><div><h1>TurnPlan</h1><p class="date">Turnos, férias, horas e lembretes num só calendário, para cada trabalho</p></div></header>
+<p>O TurnPlan é a app Android para quem trabalha por turnos e para quem tem horários para organizar. Escolha o seu trabalho, indique o turno de hoje e o calendário preenche-se sozinho.</p>
+<div class="shots">
+<img src="immagini/pt-1.jpg" width="540" height="960" loading="lazy" alt="O calendário do mês com turnos e eventos">
+<img src="immagini/pt-2.jpg" width="540" height="960" loading="lazy" alt="A escolha do horário de trabalho">
+<img src="immagini/pt-3.jpg" width="540" height="960" loading="lazy" alt="O relatório de turnos e horas">
+</div>
+<h2>O que pode fazer</h2>
+<ul>
+<li>Começar com horários prontos ou criar a sua sequência de turnos e folgas.</li>
+<li>Adicionar férias, licenças, horas extra, notas e prazos, com lembretes.</li>
+<li>Ver horas, férias e turnos realizados, e exportar tudo em PDF.</li>
+<li>Usar os widgets e abrir o calendário no computador, na mesma rede Wi-Fi.</li>
+</ul>
+<h2>Google Calendar: para que serve e que dados usa</h2>
+<p>A ligação é opcional e só começa se a ativar. A app pede autorização para:</p>
+<ul>
+<li><b>criar um calendário próprio</b> na sua conta e manter atualizados os turnos e eventos que escolher;</li>
+<li><b>ver a lista dos seus calendários</b>, para escolher de quais importar;</li>
+<li><b>ler os eventos</b> dos calendários escolhidos, para os copiar para o TurnPlan quando o pedir. O TurnPlan não altera nem apaga os eventos dos seus outros calendários.</li>
+</ul>
+<p>Se quiser, a app guarda os backups na pasta TurnApp do seu <b>Google Drive</b>. Só pode ver os ficheiros criados por ela.</p>
+<p>Os dados passam diretamente entre o telefone e a Google: não os recebemos, não os vendemos e não os usamos para publicidade. Pode desligar a conta na app ou retirar a autorização na sua <a href="https://myaccount.google.com/permissions">conta Google</a>.</p>
+<h2>Contactos</h2>
+<p>BravuraLabs · <a href="mailto:calendarioturnario@gmail.com">calendarioturnario@gmail.com</a></p>
+<p><a href="privacy.html#pt"><b>Política de privacidade</b></a></p>
+<p class="date">A app é gratuita, com anúncios e funções extra opcionais. É uma app independente: não representa organismos públicos nem empresas.</p>
+</article>
+<article id="fr" lang="fr">
+<header><img src="immagini/icona.png" width="72" height="72" alt=""><div><h1>TurnPlan</h1><p class="date">Horaires, congés, heures et rappels dans un seul calendrier, pour chaque métier</p></div></header>
+<p>TurnPlan est l'application Android de ceux qui travaillent en horaires décalés et de tous ceux qui ont un planning à suivre. Choisissez votre métier, indiquez votre poste du jour et le calendrier se remplit tout seul.</p>
+<div class="shots">
+<img src="immagini/fr-1.jpg" width="540" height="960" loading="lazy" alt="Le calendrier du mois avec horaires et événements">
+<img src="immagini/fr-2.jpg" width="540" height="960" loading="lazy" alt="Le choix de l'horaire de travail">
+<img src="immagini/fr-3.jpg" width="540" height="960" loading="lazy" alt="Le rapport des services et des heures">
+</div>
+<h2>Ce que vous pouvez faire</h2>
+<ul>
+<li>Partir d'horaires prêts ou composer votre suite de postes et de repos.</li>
+<li>Ajouter congés, absences, heures supplémentaires, notes et échéances, avec des rappels.</li>
+<li>Voir heures, congés et services effectués, et tout exporter en PDF.</li>
+<li>Utiliser les widgets et ouvrir le calendrier sur un ordinateur du même réseau Wi-Fi.</li>
+</ul>
+<h2>Google Calendar : à quoi il sert et quelles données il utilise</h2>
+<p>La connexion est facultative et ne démarre que si vous l'activez. L'application demande l'autorisation de :</p>
+<ul>
+<li><b>créer un calendrier dédié</b> dans votre compte et y tenir à jour les horaires et événements choisis ;</li>
+<li><b>voir la liste de vos calendriers</b>, pour que vous choisissiez ceux à importer ;</li>
+<li><b>lire les événements</b> des calendriers choisis, pour les copier dans TurnPlan à votre demande. TurnPlan ne modifie et ne supprime pas les événements de vos autres calendriers.</li>
+</ul>
+<p>Si vous le souhaitez, l'application enregistre les sauvegardes dans le dossier TurnApp de votre <b>Google Drive</b>. Elle ne voit que les fichiers qu'elle a créés.</p>
+<p>Les données passent directement entre le téléphone et Google : nous ne les recevons pas, ne les vendons pas et ne les utilisons pas pour la publicité. Vous pouvez déconnecter le compte dans l'application ou retirer l'autorisation dans votre <a href="https://myaccount.google.com/permissions">compte Google</a>.</p>
+<h2>Contact</h2>
+<p>BravuraLabs · <a href="mailto:calendarioturnario@gmail.com">calendarioturnario@gmail.com</a></p>
+<p><a href="privacy.html#fr"><b>Politique de confidentialité</b></a></p>
+<p class="date">L'application est gratuite, avec des annonces et des fonctions en plus facultatives. Elle est indépendante et ne représente ni organismes publics ni entreprises.</p>
+</article>
+<article id="de" lang="de">
+<header><img src="immagini/icona.png" width="72" height="72" alt=""><div><h1>TurnPlan</h1><p class="date">Schichten, Urlaub, Stunden und Erinnerungen in einem Kalender, für jeden Beruf</p></div></header>
+<p>TurnPlan ist die Android-App für alle, die im Schichtdienst arbeiten oder ihre Arbeitszeiten im Blick behalten wollen. Wähle deinen Beruf, gib die heutige Schicht an, und der Kalender füllt sich von selbst.</p>
+<div class="shots">
+<img src="immagini/de-1.jpg" width="540" height="960" loading="lazy" alt="Der Monatskalender mit Schichten und Ereignissen">
+<img src="immagini/de-2.jpg" width="540" height="960" loading="lazy" alt="Die Wahl des Dienstplans">
+<img src="immagini/de-3.jpg" width="540" height="960" loading="lazy" alt="Der Bericht über Schichten und Stunden">
+</div>
+<h2>Das kannst du tun</h2>
+<ul>
+<li>Mit fertigen Dienstplänen starten oder eine eigene Folge aus Schichten und freien Tagen anlegen.</li>
+<li>Urlaub, Freistellung, Überstunden, Notizen und Fristen mit Erinnerungen hinzufügen.</li>
+<li>Stunden, Urlaub und geleistete Schichten sehen und alles als PDF exportieren.</li>
+<li>Widgets nutzen und den Kalender am Computer im selben WLAN öffnen.</li>
+</ul>
+<h2>Google Calendar: wozu er dient und welche Daten er nutzt</h2>
+<p>Die Verbindung ist freiwillig und startet nur, wenn du sie einschaltest. Die App bittet um die Berechtigung:</p>
+<ul>
+<li><b>einen eigenen Kalender anzulegen</b> und darin die gewählten Schichten und Ereignisse aktuell zu halten;</li>
+<li><b>die Liste deiner Kalender zu sehen</b>, damit du auswählst, aus welchen importiert wird;</li>
+<li><b>die Ereignisse zu lesen</b>, die in den gewählten Kalendern stehen, um sie auf deinen Wunsch in TurnPlan zu kopieren. TurnPlan ändert und löscht keine Ereignisse in deinen anderen Kalendern.</li>
+</ul>
+<p>Wenn du möchtest, speichert die App Sicherungen im Ordner TurnApp deines <b>Google Drive</b>. Sie sieht nur die von ihr erstellten Dateien.</p>
+<p>Die Daten gehen direkt zwischen Telefon und Google hin und her: Wir erhalten sie nicht, verkaufen sie nicht und nutzen sie nicht für Werbung. Du kannst das Konto in der App trennen oder die Berechtigung in deinem <a href="https://myaccount.google.com/permissions">Google-Konto</a> entziehen.</p>
+<h2>Kontakt</h2>
+<p>BravuraLabs · <a href="mailto:calendarioturnario@gmail.com">calendarioturnario@gmail.com</a></p>
+<p><a href="privacy.html#de"><b>Datenschutzerklärung</b></a></p>
+<p class="date">Die App ist kostenlos, mit Anzeigen und freiwilligen Extrafunktionen. Sie ist unabhängig und vertritt keine Behörden oder Unternehmen.</p>
+</article>
+</main>
+<script>
+// Una lingua alla volta: quella dell'indirizzo (#it), altrimenti quella del browser, altrimenti l'inglese. Senza script si vedono tutte.
+const pages = [...document.querySelectorAll("article")];
+function show() {
+  const wanted = [location.hash.slice(1), ...(navigator.languages || []).map(l => l.slice(0, 2)), "en"];
+  const id = wanted.find(l => pages.some(p => p.id === l));
+  pages.forEach(p => p.hidden = p.id !== id);
+  document.querySelectorAll("nav a").forEach(a => a.hash === "#" + id ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current"));
+  document.documentElement.lang = id;
+  scrollTo(0, 0);
+}
+addEventListener("hashchange", show);
+show();
+</script>
+</body>
+</html>
